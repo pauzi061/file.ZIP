@@ -1,0 +1,3 @@
+tanggal,supplier,sku,nama_produk,qty,status
+2025-08-01,Supplier A,SKU123,Produk A,100,diterima
+2025-08-02,Supplier B,SKU456,Produk B,200,dalam perjalanan
